@@ -1,0 +1,44 @@
+streamlit
+pandas
+pillow
+plotly
+pymysql
+pdfminer3
+nltk
+spacy>=3.7
+streamlit-tags
+pafy
+youtube-dl
+
+
+
+
+
+
+
+
+# Streamlit Framework
+streamlit>=1.28.0
+
+# PDF Processing
+pdfminer.six>=20221105
+
+# Image Processing
+Pillow>=10.0.0
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# Database
+PyMySQL>=1.1.0
+
+# Password Hashing
+bcrypt>=4.0.1
+
+# Natural Language Processing
+spacy>=3.6.0
+
+# Visualization
+matplotlib>=3.7.0
+
